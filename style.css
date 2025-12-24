@@ -1,0 +1,36 @@
+body {
+  padding-top: 70px;
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  padding: 90px 0;
+}
+
+/* Category Buttons */
+#categoryBtns .btn {
+  margin: 5px;
+  border-radius: 20px;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
